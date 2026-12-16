@@ -63,5 +63,5 @@ Before that, I spent 2012 to 2025 at [INTAGE Inc.](https://www.intage.co.jp/engl
 
 ## Patents
 
-1. Naoko Oshiro, Sora Shiraishi, **Akihiro Takemura**. Data processing systems, data processing methods, and data processing programs. JP7540040. (Patent)
+1. Naoko Oshiro, Sora Shiraishi, **Akihiro Takemura**. Information processing system, information processing method, and information processing program. JP7540040. ([Patent](https://patents.google.com/patent/JP7540040B1/en))
 1. **Akihiro Takemura**. Data management systems, data management methods, and data management programs. JP6857200. ([Patent](https://patents.google.com/patent/JP6857200B2/en))
