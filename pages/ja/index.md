@@ -52,7 +52,7 @@ pagination:
 
 ## 研究発表（査読なし）
 
-1. 竹村彰浩, 井上克巳. ショートカット推論を抑制するニューロシンボリック手法. 2025年度人工知能学会全国大会（第39回）. 2025. ([発表](https://www.jstage.jst.go.jp/article/pjsai/JSAI2025/0/JSAI2025_1Win408/_article/-char/ja/))
+1. 竹村彰浩, 井上克巳. ショートカット推論を抑制するニューロシンボリック手法. 2025年度人工知能学会全国大会（第39回）. 2025. ([ポスター](https://www.jstage.jst.go.jp/article/pjsai/JSAI2025/0/JSAI2025_1Win408/_article/-char/ja/))
 1. 竹村彰浩, 井上克巳. 微分可能な論理プログラムによるDistant Supervision. 2024年度人工知能学会全国大会（第38回）. 2024. ([口頭発表](https://www.jstage.jst.go.jp/article/pjsai/JSAI2024/0/JSAI2024_1F3GS105/_article/-char/ja/))
 1. Akihiro Takemura. Knowledge Representation Methods for Bridging Machine Learning and Logical Reasoning. Doctoral Consortium, The 16th International Conference on Logic Programming and Non-monotonic Reasoning (LPNMR 2022). 2022. ([発表](https://sites.google.com/view/lpnmr2022/doctoral-consortium))
 1. Akihiro Takemura, Katsumi Inoue. Rule Extraction from Decision Tree Ensembles by Answer Set Programming. The 17th International Conference on Principles of Knowledge Representation and Reasoning (KR 2020). 2020. ([ポスター](https://kr2020.inf.unibz.it/page/accepted_papers))

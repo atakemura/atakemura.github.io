@@ -55,7 +55,7 @@ Before that, I spent 2012 to 2025 at [INTAGE Inc.](https://www.intage.co.jp/engl
 
 ## Presentations (not peer reviewed)
 
-1. Akihiro Takemura, Katsumi Inoue. Towards Neurosymbolic Reasoning that Mitigates Shortcut Reasoning. The 39th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI 2025). 2025. ([Presentation](https://www.jstage.jst.go.jp/article/pjsai/JSAI2025/0/JSAI2025_1Win408/_article/-char/en))
+1. Akihiro Takemura, Katsumi Inoue. Towards Neurosymbolic Reasoning that Mitigates Shortcut Reasoning. The 39th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI 2025). 2025. ([Poster](https://www.jstage.jst.go.jp/article/pjsai/JSAI2025/0/JSAI2025_1Win408/_article/-char/en))
 1. Akihiro Takemura, Katsumi Inoue. Differentiable Logic Program for Distant Supervision. The 38th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI 2024). 2024. ([Oral](https://www.jstage.jst.go.jp/article/pjsai/JSAI2024/0/JSAI2024_1F3GS105/_article/-char/en))
 1. Akihiro Takemura. Knowledge Representation Methods for Bridging Machine Learning and Logical Reasoning. Doctoral Consortium, The 16th International Conference on Logic Programming and Non-monotonic Reasoning (LPNMR 2022). 2022. ([Presentation](https://sites.google.com/view/lpnmr2022/doctoral-consortium))
 1. Akihiro Takemura, Katsumi Inoue. Rule Extraction from Decision Tree Ensembles by Answer Set Programming. The 17th International Conference on Principles of Knowledge Representation and Reasoning (KR 2020). 2020. ([Poster](https://kr2020.inf.unibz.it/page/accepted_papers))
