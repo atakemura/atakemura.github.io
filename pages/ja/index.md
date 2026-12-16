@@ -27,21 +27,24 @@ pagination:
 
 # 研究業績
 
-## 雑誌論文 / 会議論文 (査読あり)
+## 雑誌論文（査読あり）
 
-1. Akihiro Takemura, Katsumi Inoue, Masaaki Nishino. Constraint-Based Analysis of Reasoning Shortcuts in Neurosymbolic Learning. Proceedings of the 23rd International Conference on Principles of Knowledge Representation and Reasoning (KR 2026), 1132-1142. 2026. ([国際会議](https://doi.org/10.24963/kr.2026/106))
-1. Akihiro Takemura, Katsumi Inoue. Differentiable Logic Programming to Mitigate Reasoning Shortcuts in Neurosymbolic Systems. The 42nd International Conference on Logic Programming (Technical Communications) (ICLP 2026). 2026. ([国際会議](https://arxiv.org/abs/2607.21185))
-1. Taisuke Sato, Akihiro Takemura, Katsumi Inoue. Towards End-to-End ASP Computation. Neurosymbolic Artificial Intelligence 2. 2026. ([雑誌](https://doi.org/10.1177/29498732261419298))
 1. Sora Shiraishi, Afiqah Adilla, Naoko Oshiro, Anqi Zhu, Akihiro Takemura. METSQA: Evaluating LLMs Numerical Reasoning Capabilities in Multi-Entity Time-Series Question Answering Task. Journal of Natural Language Processing 33 (3), 1555-1590. 2026. ([論文誌](https://doi.org/10.5715/jnlp.33.1555))
-1. Akihiro Takemura. Differentially-Private Diffusion in Schema-Aware Latent Space. The 7th ACM International Conference on AI in Finance (ICAIF 2026). 2026. ([国際会議](https://dl.acm.org/doi/proceedings/10.1145/3858063))
-1. Akihiro Takemura, Masayuki Otani, Katsumi Inoue. Formally Explaining Decision Tree Models with Answer Set Programming. The 41st International Conference on Logic Programming (Technical Communications) (ICLP 2025), EPTCS 439, 420-437. 2025. (国際会議)
-1. Akihiro Takemura, Katsumi Inoue. Differentiable Logic Programming for Distant Supervision. European Conference on Artificial Intelligence (ECAI) 392, 1301 - 1308. 2024. (国際会議)
-1. Akihiro Takemura, Katsumi Inoue. Generating Global and Local Explanations for Tree-Ensemble Learning Methods by Answer Set Programming. Theory and Practice of Logic Programming 24 (5), 973-1010. 2024. (雑誌)
-1. Akihiro Takemura, Katsumi Inoue. Gradient-Based Supported Model Computation in Vector Spaces. The 16th International Conference on Logic Programming and Non-monotonic Reasoning (LPNMR 2022). 2022. (国際会議)
-1. Akihiro Takemura, Katsumi Inoue. Generating Explainable Rule Sets from Tree-Ensemble Learning Methods by Answer Set Programming. The 37th International Conference on Logic Programming (Technical Communications) (ICLP 2021). 2021. ([国際会議](https://arxiv.org/abs/2109.08290))
-1. Akihiro Takemura, Katsumi Inoue. Gradient-Based Supported Model Computation in Vector Spaces. The 14th Workshop on Answer Set Programming and Other Computing Paradigms (ASPOCP 2021). 2021. ([ワークショップ](http://ceur-ws.org/Vol-2970/aspocppaper1.pdf))
+1. Taisuke Sato, Akihiro Takemura, Katsumi Inoue. Towards End-to-End ASP Computation. Neurosymbolic Artificial Intelligence 2. 2026. ([雑誌](https://doi.org/10.1177/29498732261419298))
+1. Akihiro Takemura, Katsumi Inoue. Generating Global and Local Explanations for Tree-Ensemble Learning Methods by Answer Set Programming. Theory and Practice of Logic Programming 24 (5), 973-1010. 2024. ([雑誌](https://doi.org/10.1017/S1471068424000401))
 1. Akihiro Takemura, Linda J. McAllister, Sam Hart, Natalie E. Pridmore, Peter B. Karadakov, Adrian C. Whitwood and  Duncan W. Bruce. Halogen‐and Hydrogen‐Bonded Salts and Co‐crystals Formed from 4‐Halo‐2, 3, 5, 6‐tetrafluorophenol and Cyclic Secondary and Tertiary Amines: Orthogonal and Non‐orthogonal Halogen and Hydrogen Bonding, and Synthetic Analogues of Halogen‐Bonded Biological Systems. *Chemistry–A European Journal* 20.22:6721-6732, 2014. ([雑誌論文](https://chemistry-europe.onlinelibrary.wiley.com/doi/pdf/10.1002/chem.201402128))
 1. Akihiro Takemura, Linda J. McAllister, Peter B. Karadakov, Natalie E. Pridmore, Adrian C. Whitwood and  Duncan W. Bruce. Competition and cooperation: hydrogen and halogen bonding in co-crystals involving 4-iodotetrafluorobenzoic acid, 4-iodotetrafluorophenol and 4-bromotetrafluorophenol. *CrystEngComm* 16.20:4254-4264, 2014. ([雑誌論文](https://pubs.rsc.org/en/content/articlelanding/2014/ce/c4ce00319e/))
+
+## 国際会議・ワークショップ論文（査読あり）
+
+1. Akihiro Takemura. Differentially-Private Diffusion in Schema-Aware Latent Space. The 7th ACM International Conference on AI in Finance (ICAIF 2026). 2026. ([国際会議](https://dl.acm.org/doi/proceedings/10.1145/3858063))
+1. Akihiro Takemura, Katsumi Inoue, Masaaki Nishino. Constraint-Based Analysis of Reasoning Shortcuts in Neurosymbolic Learning. Proceedings of the 23rd International Conference on Principles of Knowledge Representation and Reasoning (KR 2026), 1132-1142. 2026. ([国際会議](https://doi.org/10.24963/kr.2026/106))
+1. Akihiro Takemura, Katsumi Inoue. Differentiable Logic Programming to Mitigate Reasoning Shortcuts in Neurosymbolic Systems. The 42nd International Conference on Logic Programming (Technical Communications) (ICLP 2026). 2026. ([国際会議](https://arxiv.org/abs/2607.21185))
+1. Akihiro Takemura, Masayuki Otani, Katsumi Inoue. Formally Explaining Decision Tree Models with Answer Set Programming. The 41st International Conference on Logic Programming (Technical Communications) (ICLP 2025), EPTCS 439, 420-437. 2025. ([国際会議](https://doi.org/10.4204/EPTCS.439.29))
+1. Akihiro Takemura, Katsumi Inoue. Differentiable Logic Programming for Distant Supervision. European Conference on Artificial Intelligence (ECAI) 392, 1301 - 1308. 2024. ([国際会議](https://doi.org/10.3233/FAIA240628))
+1. Akihiro Takemura, Katsumi Inoue. Gradient-Based Supported Model Computation in Vector Spaces. The 16th International Conference on Logic Programming and Non-monotonic Reasoning (LPNMR 2022). 2022. ([国際会議](https://doi.org/10.1007/978-3-031-15707-3_26))
+1. Akihiro Takemura, Katsumi Inoue. Generating Explainable Rule Sets from Tree-Ensemble Learning Methods by Answer Set Programming. The 37th International Conference on Logic Programming (Technical Communications) (ICLP 2021). 2021. ([国際会議](https://doi.org/10.4204/EPTCS.345.26))
+1. Akihiro Takemura, Katsumi Inoue. Gradient-Based Supported Model Computation in Vector Spaces. The 14th Workshop on Answer Set Programming and Other Computing Paradigms (ASPOCP 2021). 2021. ([ワークショップ](https://ceur-ws.org/Vol-2970/aspocppaper1.pdf))
 
 ## プレプリント（査読なし）
 
